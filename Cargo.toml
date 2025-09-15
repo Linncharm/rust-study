@@ -1,0 +1,31 @@
+[package]
+name = "rust-study"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+tokio = { version = "1.0", features = ["full"] }
+reqwest = { version = "0.11", features = ["json"] }
+toml = "0.8"
+
+[[example]]
+name = "ownership_borrowing"
+path = "examples/ownership_borrowing.rs"
+
+[[example]]
+name = "structs_enums"
+path = "examples/structs_enums.rs"
+
+[[example]]
+name = "error_handling"
+path = "examples/error_handling.rs"
+
+[[example]]
+name = "collections_iterators"
+path = "examples/collections_iterators.rs"
+
+[[example]]
+name = "modules_packages"
+path = "examples/modules_packages.rs"
